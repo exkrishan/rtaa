@@ -1,3 +1,9 @@
+**Current Milestone: v0.2-ingest**
+Phase 1.5 complete — ingestion loop operational with local + S3 scaffold
+Next phase: Intent detection and KB recommendations
+
+---
+
 # rtaa — Real-Time Agent Assist (Demo)
 
 Next.js 14 + TypeScript demo for Exotel RT Agent Assist (S3 transcripts + Supabase).
