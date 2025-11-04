@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+
+# Environment variables
+.env.local
+.env.*.local
+
+# System files
+.DS_Store
+
+# Editor directories
+.vscode/
+
+# Testing
+coverage/
+
+# Build output
+dist/
